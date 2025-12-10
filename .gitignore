@@ -1,0 +1,22 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtualenv
+venv/
+.env/
+
+# Build outputs
+c_engine
+*.o
+*.out
+*.log
+
+# Runtime data
+blocks/
+manifests/
+
+# OS-specific
+.DS_Store
+Thumbs.db
